@@ -27,6 +27,7 @@ __Sr.No.__ | **Summary**
 2 | **FEATURE:** New operation /v2/bets/straight Query bets by uniqueRequestId is now supported in /v2/bets only. For more details see https://pinnacleapi.github.io/betsapi#tag/Get-Bets 
 3  | 	**BUGFIX:** Place bet operations return proper error in case of zero stake
 4  |  ```javascript
-string.fontcolor("Orange")
-``` **DECOMMISSIONING:** /v1/bets/place will be decommissioned January 15th 2018 , please migrate to /v2/bets/straight 
+        string.fontcolor("Orange") **DECOMMISSIONING:**
+      ```
+  /v1/bets/place will be decommissioned January 15th 2018 , please migrate to /v2/bets/straight 
 5  |    **DECOMMISSIONING:** /v1/bets will be decommissioned January 15th 2018 , please migrate to /v2/bets
