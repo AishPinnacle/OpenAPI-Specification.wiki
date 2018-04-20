@@ -104,3 +104,9 @@ __Sr.No.__ | **Summary**
 ------------ | -------------
 1|**FEATURE:** NEW OPERATION ['/v1/cancellationReasons'] - Get cancellation reasons API call
 2 |**FEATURE:** 'cancellationReason' field added to response for 'v1/bets', 'v1/fixures/settled' and 'v1/fixtures/special/settled' operations
+
+
+
+
+**Version 7.7**
+
