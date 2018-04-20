@@ -86,5 +86,21 @@ __Sr.No.__ | **Summary**
 3|**FEATURE**: updateSequence, new property in the Get Bets response for all bet types.
 
 
+**Version 7.9**
 
 
+**Sr.No.** | **Summary**
+------------ | -------------
+1|**IMPROVEMENT**: Performance optimizations when querying lines
+2 |**FIX**: Parlay odds returning incorrect values
+3|**FEATURE**:FEATURE: New Contest Limits calculation
+
+
+
+**Version 7.8**
+
+
+**Sr.No.** | **Summary**
+------------ | -------------
+1|**FEATURE:** NEW OPERATION ['/v1/cancellationReasons'] - Get cancellation reasons API call
+2 |**FEATURE:** 'cancellationReason' field added to response for 'v1/bets', 'v1/fixures/settled' and 'v1/fixtures/special/settled' operations
