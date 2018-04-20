@@ -1,5 +1,6 @@
 ## **API Changelog**
-<span style="color:red"> **January 04, 2018 - Lines API** </span>
+
+<span style="color:red">some **January 04, 2018 - Lines API** text</span>
 
 __Sr.No.__ | **Summary**
 ------------ | -------------
