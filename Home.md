@@ -1,7 +1,6 @@
 ## **API Changelog**
 
-<span style= "color:red" > **January 04, 2018 - Lines API** </span>
-
+**January 04, 2018 - Lines API** 
 __Sr.No.__ | **Summary**
 ------------ | -------------
 1|**Fix**: v1/odds/special - When contestant line is no longer offered, delta calls on API should return contestant lline with null price
