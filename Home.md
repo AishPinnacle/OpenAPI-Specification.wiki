@@ -28,3 +28,30 @@ __Sr.No.__ | **Summary**
 3  | 	**BUGFIX:** Place bet operations return proper error in case of zero stake
 4  | **DECOMMISSIONING:** /v1/bets/place will be decommissioned January 15th 2018 , please migrate to /v2/bets/straight 
 5  |    **DECOMMISSIONING:** /v1/bets will be decommissioned January 15th 2018 , please migrate to /v2/bets
+
+
+### **Archive - API Release Notes**
+**Date** | **Version**
+------------ | -------------
+20-Sep-2017|7.12
+27-Jul-2017 | 7.11
+19-Jul-2017 | 7.10
+03-May-2017|7.9
+13-Dec-2016|7.8
+10-Nov-2016 | 7.7
+30-Aug-2016 | 7.6
+21-Jul-2016|7.5
+
+
+**Version 7.12**
+
+**Sr.No.** | **Summary**
+------------ | -------------
+1|**FEATURE:** fixtures/settled now returns Team1ScoreSets and Team2ScoreSets for Tennis
+2 |**FIX:** Odds and Fixtures now filters using the EventIds when the LeagueIds are not provided
+3|**FIX:** Translations should now properly handle "+" character from the querystring
+4|**FIX:** v2/leagues now returns "400 - Bad Request" when provided with invalid sportId
+5|**FIX:** Specials: Incorrect contestant prices in '/v1/odds/special'. '/v1/line/special' returns correct price.
+
+
+
