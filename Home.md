@@ -9,6 +9,8 @@ __Sr.No.__ | **Summary**
 4  |	**Fix**: v1/fixtures/settled for Tennis sometimes returns negative value for team1ScoreSets and team2ScoreSets fields
 
 
+
+
 **December 21, 2017 - Lines API**
 
 __Sr.No.__ | **Summary**
