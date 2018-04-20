@@ -53,5 +53,29 @@ __Sr.No.__ | **Summary**
 4|**FIX:** v2/leagues now returns "400 - Bad Request" when provided with invalid sportId
 5|**FIX:** Specials: Incorrect contestant prices in '/v1/odds/special'. '/v1/line/special' returns correct price.
 
+**Version 7.11**
+
+
+##### **Lines API and Bets API**
+
+**Sr.No.** | **Summary**
+------------ | -------------
+1|**FEATURE:** fixtures/settled now returns Team1ScoreSets and Team2ScoreSets for Tennis
+
+
+**Version 7.10**
+
+
+**Lines API**
+
+**Sr.No.** | **Summary**
+------------ | -------------
+1|**FIX:** 500 Internal Error on Get Parlay Line
+2 |**FIX:** Incorrect Limits for certain customers on Get Line
+3|**FIX:** Add league name to the Get Fixtures response
+
+
+
+
 
 
