@@ -63,6 +63,8 @@ __Sr.No.__ | **Summary**
 1|**FEATURE:** fixtures/settled now returns Team1ScoreSets and Team2ScoreSets for Tennis
 
 
+
+
 **Version 7.10**
 
 
@@ -75,6 +77,13 @@ __Sr.No.__ | **Summary**
 3|**FIX:** Add league name to the Get Fixtures response
 
 
+**Bets API**
+
+**Sr.No.** | **Summary**
+------------ | -------------
+1|**FEATURE**: New operation Get Betting Status
+2 |**FEATURE**: isMaxStakeBet, new property in the Place Bet request 
+3|**FEATURE**: updateSequence, new property in the Get Bets response for all bet types.
 
 
 
