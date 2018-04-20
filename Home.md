@@ -1,7 +1,7 @@
 ## **API Changelog**
 **January 04, 2018 - Lines API**
 
-**Sr. No. **| **Summary**
+__Sr. No.__ | **Summary**
 ------------ | -------------
 1|**Fix**: v1/odds/special - When contestant line is no longer offered, delta calls on API should return contestant lline with null price
 2 | **Fix**: v1/line/special - API incorrectly returns successful response for offline events and when wager cutoff is in the past
