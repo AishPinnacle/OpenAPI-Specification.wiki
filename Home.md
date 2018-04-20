@@ -10,6 +10,7 @@ __Sr.No.__ | **Summary**
 
 
 **December 21, 2017 - Lines API**
+
 __Sr.No.__ | **Summary**
 ------------ | -------------
 1|**FIX:** /v1/fixtures/special - eventId filtering not working
