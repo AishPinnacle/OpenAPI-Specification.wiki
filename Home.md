@@ -111,3 +111,7 @@ __Sr.No.__ | **Summary**
 
 **Version 7.7**
 
+**Sr.No.** | **Summary**
+------------ | -------------
+1|**FIX:** Appropriate HTTP STATUS CODE on error.
+
