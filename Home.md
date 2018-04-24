@@ -134,7 +134,7 @@ v1/bets/parlay,v1/fixtures,v1/line/parlay,v1/line/teaser,v1/odds, v1/odds/parlay
 
 
 
-**Version 7.5**
+**Version 7.5**  INCOMPLETE
 
 **Sr.No.** | **Summary**
 ------------ | -------------
