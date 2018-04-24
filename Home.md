@@ -111,7 +111,10 @@ __Sr.No.__ | **Summary**
 
 **Version 7.7**
 
-**Sr.No.** | **Summary**
------------- | -------------
-1|**FIX:** Appropriate HTTP STATUS CODE on error.
+**FIX:** Appropriate HTTP STATUS CODE on error.
+
+**Endpoint** | **Scenario**|**Previous Response (HTTP_STATUS)** | **New response (HTTP_STATUS)**
+------------ | -------------|------------ | -------------
+
+
 
