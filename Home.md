@@ -109,7 +109,7 @@ __Sr.No.__ | **Summary**
 
 
 
-**Version 7.7**
+**Version 7.7** INCOMPLETE
 
 **FIX:** Appropriate HTTP STATUS CODE on error.
 
@@ -119,6 +119,11 @@ v2/leagues | Request Invalid |[Error Msg] (200) |	BAD_REQUEST (400)
 v1/currencies,v1/leagues,v1/sports,v2/leagues,v2/sports| Server encountered error during processing |Internal server error (200) |INTERNAL_SERVER_ERROR (500)                                                                                                                                                                           
 v1/bets/parlay,v1/fixtures,v1/line/parlay,v1/line/teaser,v1/odds, v1/odds/parlay,v1/odds/teaser,v1/periods,v1/fixtures/special,v1/fixtures/special/settled| Accept header set to application/xml |INVALID_REQUEST_DATA (400)|ACCEPT_TYPE_NOT_SUPPORTED (406)
 
+
+**Version 7.6**
+
+**Sr.No.** | **Summary**
+------------ | -------------
 
 
 
