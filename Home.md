@@ -120,6 +120,9 @@ v1/currencies,v1/leagues,v1/sports,v2/leagues,v2/sports| Server encountered erro
 v1/bets/parlay,v1/fixtures,v1/line/parlay,v1/line/teaser,v1/odds, v1/odds/parlay,v1/odds/teaser,v1/periods,v1/fixtures/special,v1/fixtures/special/settled| Accept header set to application/xml |INVALID_REQUEST_DATA (400)|ACCEPT_TYPE_NOT_SUPPORTED (406)
 
 
+
+
+
 **Version 7.6**
 
 **Sr.No.** | **Summary**
@@ -127,5 +130,19 @@ v1/bets/parlay,v1/fixtures,v1/line/parlay,v1/line/teaser,v1/odds, v1/odds/parlay
 1 |	**BUG: **API returns XML on /odds and /fixtures when ContentType header value is XML and Accept header is not specified
 2|**FEATURE:** Add eventId filter to Get Odds and Get Fixtures call
 3|**IMPROVEMENT: **Get CANCELLED Bets performance improvement
+
+
+
+
+**Version 7.5**
+
+**Sr.No.** | **Summary**
+------------ | -------------
+1|**IMPROVEMENT:** Change on the Get Odds behavior. Events and periods will appear in the response as per the matrix:         
+2|**IMPROVEMENT:** HTTP status/Response codes adjusted
+3|**FEATURE:** Added eventCount to Get Leagues and Get Sports response
+4|**FEATURE:** Added new operation Get Periods, to return all sport periods                                          GET /v1/periods?sportid={sportid}
+5|IMPROVEMENT: PlaceBet (straight) operation returns accepted price (only for ACCEPTED bets)
+6|FEATURE: Added more currencies to the Get Currencies response
 
 
