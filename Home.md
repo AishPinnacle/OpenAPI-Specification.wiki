@@ -124,7 +124,8 @@ v1/bets/parlay,v1/fixtures,v1/line/parlay,v1/line/teaser,v1/odds, v1/odds/parlay
 
 **Sr.No.** | **Summary**
 ------------ | -------------
-
-
+1 |	**BUG: **API returns XML on /odds and /fixtures when ContentType header value is XML and Accept header is not specified
+2|**FEATURE:** Add eventId filter to Get Odds and Get Fixtures call
+3|**IMPROVEMENT: **Get CANCELLED Bets performance improvement
 
 
