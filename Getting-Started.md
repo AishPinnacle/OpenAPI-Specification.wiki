@@ -241,3 +241,10 @@ If the bet was **ACCEPTED**, the response includes the full bet details:
 </td>
 </tr>
 </table>
+
+We apply live delay of around 6 seconds, so the first call to Get Bets V2 should be 6 seconds after placing a bet. 
+
+30 minutes after placing a bet, we will stop returning a response for provided uniqueRequestId. This is due to cache cleanup to maintain optimal performance.
+
+Please also note that the RUNNING bet list does not return any live delay bets that are PENDING_ACCEPTANCE or NOT_ACCEPTED.
+
