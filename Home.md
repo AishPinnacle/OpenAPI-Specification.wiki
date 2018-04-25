@@ -146,3 +146,71 @@ v1/bets/parlay,v1/fixtures,v1/line/parlay,v1/line/teaser,v1/odds, v1/odds/parlay
 6|FEATURE: Added more currencies to the Get Currencies response
 
 
+
+
+<tbody>
+    <TABLE>
+<tr>
+<td>Sr. No.</td>
+<td>Summary</td>
+</tr>
+<tr>
+<td>1</td>
+<td align="left"><strong>IMPROVEMENT:</strong> Change on the Get Odds behavior.&nbsp;Events and periods will appear in the response as per the matrix:<br>&nbsp;
+
+<table class="confluenceTable" width="881" height="78">
+<tbody>
+<tr><td> </td><th colspan="2" class="confluenceTh">Event with&nbsp;<span>all</span>&nbsp;periods in the past</th><th colspan="2" class="confluenceTh">Event with&nbsp;<span>at least one&nbsp;</span>period in the future</th></tr>
+<tr><th colspan="1" class="confluenceTh"><strong>Operation/API Version</strong></th>
+<td colspan="1" class="confluenceTd"><strong>v7.5</strong></td>
+<td colspan="1" class="confluenceTd"><strong>v7.4</strong></td>
+<td colspan="1" class="confluenceTd"><strong>v7.5</strong></td>
+<td colspan="1" class="confluenceTd"><strong>v7.4</strong></td>
+</tr>
+<tr><th class="confluenceTh">Get Odds Snapshot</th>
+<td colspan="1" class="confluenceTd">No</td>
+<td colspan="1" class="confluenceTd">Yes</td>
+<td colspan="1" class="confluenceTd">Yes</td>
+<td colspan="1" class="confluenceTd">Yes</td>
+</tr>
+<tr><th colspan="1" class="confluenceTh">Get Odds Delta</th>
+<td colspan="1" class="confluenceTd">Yes<strong>*</strong></td>
+<td colspan="1" class="confluenceTd">Yes</td>
+<td colspan="1" class="confluenceTd">Yes<strong>*</strong></td>
+<td colspan="1" class="confluenceTd">Yes</td>
+</tr>
+</tbody>
+</table>
+
+<p><strong>*&nbsp;GetOdds will return empty period if the cutoff time is in the past, similar to following:</strong></p>
+<p>{"periods": [{</p>
+<p>&nbsp; &nbsp; "lineId": 314110088,<br>&nbsp; &nbsp; "number": 0,<br>&nbsp; &nbsp; "cutoff": "2016-06-22T21:00:00Z"<br>}]}</p>
+</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td align="left"><strong>IMPROVEMENT:</strong> HTTP status/Response codes adjusted</td>
+</tr>
+<tr>
+<td>3</td>
+<td align="left"><strong>FEATURE:</strong> Added eventCount to Get Leagues and Get Sports&nbsp;response</td>
+</tr>
+<tr>
+<td>4</td>
+<td align="left">
+<p><strong>FEATURE:</strong> Added new operation Get Periods, to return all sport periods</p>
+<p>GET&nbsp;/v1/periods?sportid={sportid}</p>
+</td>
+</tr>
+<tr>
+<td>5</td>
+<td align="left"><strong>IMPROVEMENT:</strong> PlaceBet (straight) operation returns accepted price (only for ACCEPTED bets)</td>
+</tr>
+<tr>
+<td>6</td>
+<td align="left"><strong>FEATURE:</strong> Added more currencies to the Get Currencies response</td>
+</tr>
+    </TABLE>
+
+</tbody>
