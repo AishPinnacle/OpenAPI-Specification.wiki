@@ -43,3 +43,46 @@ To place a bet, you need to call Place Bet operation.
 
 
 Table shows how to do mapping of Get Odds operation response to Place Bet and Get Line request.
+
+
+<table width="100%">
+<tbody>
+<tr><th width="30%"><strong>Parameter</strong></th><th width="70%"><strong>Get Odds response parameter</strong></th></tr>
+<tr>
+<td>sportId</td>
+<td>sportId</td>
+</tr>
+<tr>
+<td>leagueId</td>
+<td>League Type -&gt; id</td>
+</tr>
+<tr>
+<td>eventId</td>
+<td>Event Type -&gt; id</td>
+</tr>
+<tr>
+<td>periodNumber</td>
+<td>Period Type -&gt; number</td>
+</tr>
+<tr>
+<td>team</td>
+<td>
+<p>Depends on selected odds from:<br><br>· Spread Type<br>· Moneyline Type<br>· Team Total Points<br><br>check the value in the corresponding Get Leagues Response -&gt; League Type -&gt; homeTeamType and set the appropriate value.</p>
+<p><strong>Example 1:</strong><br><br>Given:<br>&nbsp;&nbsp; &nbsp;homeTeamType="Team1"<br>When:<br>&nbsp;&nbsp; &nbsp;Selected odds is Spread Type -&gt; away<br>Then:<br>&nbsp;&nbsp; &nbsp;team=Team2<br><br><strong>Example 2:</strong></p>
+<p>When:<br>&nbsp;&nbsp; &nbsp;Selected odds is Moneyline Type -&gt; draw<br>Then:<br>&nbsp;&nbsp; &nbsp;team=Draw<br><br><strong>Example 3:</strong><br><br>Given:<br>&nbsp;&nbsp; &nbsp;homeTeamType="Team2"<br>When:<br>&nbsp;&nbsp; &nbsp;Selected odds is Team Total Points Type -&gt; away<br>Then:<br>&nbsp;&nbsp; &nbsp;team=Team1</p>
+</td>
+</tr>
+<tr>
+<td>handicap</td>
+<td>Spread Type -&gt; hdp<br>Total Points Type -&gt; points<br>Team Total Points Type -&gt; Total Points Type -&gt; points</td>
+</tr>
+<tr>
+<td>lineId</td>
+<td>Period Type -&gt; lineId</td>
+</tr>
+<tr>
+<td>altLineId</td>
+<td>Spread Type -&gt;altLineId<br>Total Points Type -&gt; altLineId <br><br></td>
+</tr>
+</tbody>
+</table>
