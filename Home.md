@@ -134,19 +134,7 @@ v1/bets/parlay,v1/fixtures,v1/line/parlay,v1/line/teaser,v1/odds, v1/odds/parlay
 
 
 
-**Version 7.5**  INCOMPLETE
-
-**Sr.No.** | **Summary**
------------- | -------------
-1|**IMPROVEMENT:** Change on the Get Odds behavior. Events and periods will appear in the response as per the matrix:         
-2|**IMPROVEMENT:** HTTP status/Response codes adjusted
-3|**FEATURE:** Added eventCount to Get Leagues and Get Sports response
-4|**FEATURE:** Added new operation Get Periods, to return all sport periods                                          GET /v1/periods?sportid={sportid}
-5|IMPROVEMENT: PlaceBet (straight) operation returns accepted price (only for ACCEPTED bets)
-6|FEATURE: Added more currencies to the Get Currencies response
-
-
-
+**Version 7.5**  
 
 <tbody>
     <TABLE>
