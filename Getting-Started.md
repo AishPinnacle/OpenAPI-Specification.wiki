@@ -136,3 +136,28 @@ Prior to submitting a teaser bet you can call this endpoint to validate your pro
 **Step 4 – Call Place Teaser Bet operation**
 
 Using the information obtained from the previous steps, build and place your bet.
+
+**How to Place a Special Bet**
+
+**Step 1 – Call Get Special Fixtures operation**
+
+This will return the list of specials that are currently offered. To get updates use delta requests (with since parameter)
+
+**Step 2 – Call Get Special Odds operation**
+
+This will return the list of special odds that are currently offered. To get updates use delta requests (with since parameter)
+ 
+**Step 3 – Optionally; call Get Special Lines operation**
+
+Prior to submitting a special bet, you can call this endpoint to validate your proposed bet, calculate the effective minimum/maximum win/risk bet limits, as well as get the price you will receive for the bet without actually placing a bet.
+
+**Step 4 – Call Place Special Bet operation**
+
+Using the information obtained from the previous steps, build and place your bet.
+
+**Betting on Events with Live Delay**
+
+Bets placed on events with live delay are treated differently than other bets. They get **betId ** assigned **only once** they are **ACCEPTED**.
+
+
+The only way **to find** out the status  of such a bet is by querying  Get Bets V2 by **uniqueRequestIds**:
