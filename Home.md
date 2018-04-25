@@ -158,7 +158,7 @@ v1/bets/parlay,v1/fixtures,v1/line/parlay,v1/line/teaser,v1/odds, v1/odds/parlay
 <td>1</td>
 <td align="left"><strong>IMPROVEMENT:</strong> Change on the Get Odds behavior.&nbsp;Events and periods will appear in the response as per the matrix:<br>&nbsp;
 
-<table class="confluenceTable" width="881" height="78">
+<table >
 <tbody>
 <tr><td> </td><th colspan="2" class="confluenceTh">Event with&nbsp;<span>all</span>&nbsp;periods in the past</th><th colspan="2" class="confluenceTh">Event with&nbsp;<span>at least one&nbsp;</span>period in the future</th></tr>
 <tr><th colspan="1" class="confluenceTh"><strong>Operation/API Version</strong></th>
