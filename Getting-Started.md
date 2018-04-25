@@ -203,7 +203,41 @@ If the bet was **NOT_ACCEPTED**, the response would be:
     ]
 }
 
-
 </td>
 </tr>
-</table
+</table>
+
+If the bet was **ACCEPTED**, the response includes the full bet details:
+
+<table>
+<tr>
+<td>
+
+{
+    "straightBets": [
+        {
+            "betId": 800110193,
+            "uniqueRequestId": "86a90ab9-fca1-4703-a11c-ce329a85584e",
+            "wagerNumber": 1,
+            "placedAt": "2017-12-20T21:57:22Z",
+            "betStatus": "ACCEPTED",
+            "betType": "MONEYLINE",
+            "win": 2519.25,
+            "risk": 11991.63,
+            "oddsFormat": "AMERICAN",
+            "updateSequence": 175277412,
+            "sportId": 29,
+            "leagueId": 5595,
+            "eventId": 799939900,
+            "price": -476,
+            "teamName": "Universitario",
+            "team1": "Universitario",
+            "team2": "Club Petrolero",
+            "periodNumber": 0,
+            "isLive": "TRUE"
+        }
+    ]
+}
+</td>
+</tr>
+</table>
