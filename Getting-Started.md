@@ -157,7 +157,11 @@ Using the information obtained from the previous steps, build and place your bet
 
 **Betting on Events with Live Delay**
 
-Bets placed on events with live delay are treated differently than other bets. They get **betId ** assigned **only once** they are **ACCEPTED**.
+Bets placed on events with live delay are treated differently than other bets. They get betId  assigned only once they are **ACCEPTED**.
 
 
 The only way **to find** out the status  of such a bet is by querying  Get Bets V2 by **uniqueRequestIds**:
+
+
+/v2/bets?uniqueRequestIds=86a90ab9-fca1-4703-a11c-ce329a85584e |
+---------|
