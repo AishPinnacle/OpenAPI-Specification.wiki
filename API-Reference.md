@@ -1,4 +1,4 @@
-**Lines API**
+**[Lines API](https://github.com/AishPinnacle/OpenAPI-Specification/blob/master/linesapi-oas.yaml)**
 
 **Bets API**
 
