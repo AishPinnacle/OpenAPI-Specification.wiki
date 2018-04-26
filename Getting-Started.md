@@ -167,20 +167,20 @@ The only way **to find** out the status  of such a bet is by querying  Get Bets 
 ---------|
 
 As long as the bet is in PENDING_ACCEPTANCE, the response would be:
-<table>
-<tr>
-<td>
 
-<p>{<br>"straightBets":[<br>&nbsp;</p>
+```
+{
+    "straightBets": [
         {
-          <p>&nbsp; &nbsp;  "uniqueRequestId": "86a90ab9-fca1-4703-a11c-ce329a85584e",<br>&nbsp;&nbsp;"betStatus": " PENDING_ACCEPTANCE" <br> }          
-        
+            "uniqueRequestId": "86a90ab9-fca1-4703-a11c-ce329a85584e",
+            "betStatus": " PENDING_ACCEPTANCE"
+        }
     ]
-}</p>
+}
 
-</td>
-</tr>
-</table>
+```
+
+
 
 NOTE: Status can change from **PENDING_ACCEPTANCE** to **NOT_ACCEPTED** or **ACCEPTED**
 
