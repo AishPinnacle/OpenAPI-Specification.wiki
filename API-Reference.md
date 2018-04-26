@@ -2,4 +2,4 @@
 
 **[Bets API](https://github.com/AishPinnacle/OpenAPI-Specification/blob/master/betsapi-oas.yaml)**
 
-**Customer API**
+**[Customer API](https://github.com/AishPinnacle/OpenAPI-Specification/blob/master/customerapi-oas.yaml)**
