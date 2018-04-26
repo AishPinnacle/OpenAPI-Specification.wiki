@@ -171,15 +171,12 @@ As long as the bet is in PENDING_ACCEPTANCE, the response would be:
 <tr>
 <td>
 
-{
-    "straightBets": [
+<p>{<br>"straightBets":[<br>&nbsp;</p>
         {
-            "uniqueRequestId": "86a90ab9-fca1-4703-a11c-ce329a85584e",
-            "betStatus": " PENDING_ACCEPTANCE"
-        }
+          <p>&nbsp; &nbsp;  "uniqueRequestId": "86a90ab9-fca1-4703-a11c-ce329a85584e",<br>&nbsp;&nbsp;"betStatus": " PENDING_ACCEPTANCE" <br> }          
+        
     ]
-}
-
+}</p>
 
 </td>
 </tr>
