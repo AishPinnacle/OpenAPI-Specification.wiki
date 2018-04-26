@@ -187,9 +187,7 @@ NOTE: Status can change from **PENDING_ACCEPTANCE** to **NOT_ACCEPTED** or **ACC
 
 If the bet was **NOT_ACCEPTED**, the response would be:
 
-<table>
-<tr>
-<td>
+```
 
 {
     "straightBets": [
@@ -200,15 +198,12 @@ If the bet was **NOT_ACCEPTED**, the response would be:
     ]
 }
 
-</td>
-</tr>
-</table>
+
+```
 
 If the bet was **ACCEPTED**, the response includes the full bet details:
 
-<table>
-<tr>
-<td>
+```
 
 {
     "straightBets": [
@@ -235,9 +230,8 @@ If the bet was **ACCEPTED**, the response includes the full bet details:
         }
     ]
 }
-</td>
-</tr>
-</table>
+ 
+```
 
 We apply live delay of around 6 seconds, so the first call to Get Bets V2 should be 6 seconds after placing a bet. 
 
