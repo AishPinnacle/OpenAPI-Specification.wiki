@@ -1,5 +1,5 @@
 **[Lines API](https://github.com/AishPinnacle/OpenAPI-Specification/blob/master/linesapi-oas.yaml)**
 
-**Bets API**
+**[Bets API](https://github.com/AishPinnacle/OpenAPI-Specification/blob/master/betsapi-oas.yaml)**
 
 **Customer API**
