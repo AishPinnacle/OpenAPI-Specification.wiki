@@ -4,6 +4,53 @@
  ##  **API Changelog**
 
 
+**April 23, 2018 - Lines API**
+
+<table class="wrapped relative-table confluenceTable tablesorter tablesorter-default stickyTableHeaders" style="width: 85.6829%; padding: 0px;" role="grid"><colgroup><col style="width: 4.22806%;"><col style="width: 51.3133%;"><col style="width: 24.6637%;"></colgroup><thead class="tableFloatingHeaderOriginal" style="position: static; margin-top: 0px; left: 325px; z-index: 3; width: 952px;"></thead><thead class="tableFloatingHeader" style="display: none;"><tr role="row" class="tablesorter-headerRow"><th class="confluenceTh tablesorter-header sortableHeader tablesorter-headerUnSorted" data-column="0" tabindex="0" scope="col" role="columnheader" aria-disabled="false" unselectable="on" aria-sort="none" aria-label="Sr. No.: No sort applied, activate to apply an ascending sort" style="user-select: none;"><div class="tablesorter-header-inner">Sr. No.</div></th><th class="confluenceTh tablesorter-header sortableHeader tablesorter-headerUnSorted" data-column="1" tabindex="0" scope="col" role="columnheader" aria-disabled="false" unselectable="on" aria-sort="none" aria-label="Summary: No sort applied, activate to apply an ascending sort" style="user-select: none;"><div class="tablesorter-header-inner">Summary</div></th><th colspan="1" class="confluenceTh tablesorter-header sortableHeader tablesorter-headerUnSorted" data-column="2" tabindex="0" scope="col" role="columnheader" aria-disabled="false" unselectable="on" aria-sort="none" aria-label="Comments: No sort applied, activate to apply an ascending sort" style="user-select: none;"><div class="tablesorter-header-inner">Comments</div></th></tr></thead><tbody aria-live="polite" aria-relevant="all"><tr role="row"><td colspan="1" class="confluenceTd">1</td><td colspan="1" class="confluenceTd"><div class="content-wrapper"><p><strong>Feature:</strong></p><p>To determine if an event is open for betting , previously clients were supposed to check the event status&nbsp; in /fixtures response.</p><p>New version eliminates a need for that, when event goes offline , delta /odds call will return empty period, like this:</p>
+
+```
+{
+               "id": 484668876,
+               "periods": [
+                   {
+                       "lineId": 217892091,
+                       "number": 0,
+                       "cutoff": "2018-05-10T15:19:00Z"
+                   }
+               ]
+           }
+```
+
+
+<div><div id="highlighter_502646" class="syntaxhighlighter sh-midnight nogutter  js"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table border="0" cellpadding="0" cellspacing="0"><tbody><tr>
+</div></div><p> as soon as the event goes online again,&nbsp; delta /odds will return updated period</p>
+
+```
+{
+                  "id": 484668876,
+                  "periods": [
+                      {
+                          "lineId": 217892121,
+                          "number": 0,
+                          "cutoff": "2018-05-10T15:19:00Z",
+                          "maxSpread": 375,
+                          "spreads": [
+                              {
+                                  "hdp": -1,
+                                  "home": -109,
+                                  "away": -108
+                              }
+                          ]
+                      }
+                  ]
+              }
+
+```
+<div><div id="highlighter_371782" class="syntaxhighlighter sh-midnight nogutter  js"><div class="toolbar"><span><a href="#" class="toolbar_item command_help help"></a></span></div><table border="0" cellpadding="0" cellspacing="0"><tbody><tr></tr></tbody></table></div></div>
+</div></div><p>&nbsp;&nbsp;</p><p>This would allow clients to speed up the decision process as there is now more need to frequently check the /fixtures, as a consequence, clients can reduce the frequency of /fixtures call.</p></div></td><td colspan="1" class="confluenceTd"><br></td></tr></tbody></table>
+
+
+
 **April 09, 2018** **- Lines API**
 
 <table class="wrapped relative-table confluenceTable tablesorter tablesorter-default stickyTableHeaders" style="width: 85.6829%; padding: 0px;" role="grid"><colgroup><col style="width: 4.22806%;"><col style="width: 51.3133%;"></colgroup><thead class="tableFloatingHeader" style="display: none;"><tr role="row" class="tablesorter-headerRow"><th class="confluenceTh tablesorter-header sortableHeader tablesorter-headerUnSorted" data-column="0" tabindex="0" scope="col" role="columnheader" aria-disabled="false" unselectable="on" aria-sort="none" aria-label="Sr. No.: No sort applied, activate to apply an ascending sort" style="user-select: none;"><div class="tablesorter-header-inner">Sr. No.</div></th><th class="confluenceTh tablesorter-header sortableHeader tablesorter-headerUnSorted" data-column="1" tabindex="0" scope="col" role="columnheader" aria-disabled="false" unselectable="on" aria-sort="none" aria-label="Summary: No sort applied, activate to apply an ascending sort" style="user-select: none;"><div class="tablesorter-header-inner">Summary</div></th></tr></thead><tbody aria-live="polite" aria-relevant="all"><tr role="row"><td colspan="1" class="confluenceTd">3</td><td colspan="1" class="confluenceTd"><p><strong>Feature: I</strong>ntroduced toCurrencyCode query parameter in <span>/odds</span>. We now <span>support returning limits in different currencies. </span></p><p><span><span>For more details please check </span></span><a href="https://pinnacleapi.github.io/linesapi#operation/Odds_Straight_V1_Get" class="external-link" rel="nofollow">https://pinnacleapi.github.io/linesapi#operation/Odds_Straight_V1_Get</a></p></td></tr><tr role="row"><td colspan="1" class="confluenceTd">2</td><td colspan="1" class="confluenceTd"><p><strong>Feature: </strong>N<span>ew property altTeaser in the /fixtures. Specifies</span> whether an event is offer with alterantive teaser points. Events with alternative teaser points may vary from the teaser definition in /teaser/groups</p><p><span>For more details please check</span><span> </span><a href="https://pinnacleapi.github.io/linesapi#operation/Fixtures_V1_Get" class="external-link" rel="nofollow">https://pinnacleapi.github.io/linesapi#operation/Fixtures_V1_Get</a></p></td></tr><tr role="row"><td colspan="1" class="confluenceTd">1</td><td colspan="1" class="confluenceTd"><div class="content-wrapper"><p><strong>New Feature: </strong>New property parentId in the /fixtures</p><p><span>ParentId can be used to group associated events to the "parent" pre-game event, like in the example below:</span></p><p><span><br></span></p><div class="code panel pdl conf-macro output-block" style="border-width: 1px;" data-hasbody="true" data-macro-name="code"><div class="codeContent panelContent pdl">
