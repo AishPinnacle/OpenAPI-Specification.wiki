@@ -1,3 +1,5 @@
+<img _ngcontent-c2="" src="https://avatars2.githubusercontent.com/u/31601407?s=70&amp;u=f3c6e1cfc8a26665e4a4df6d8da4a7ee527aeceb&amp;v=4" style="background-color: transparent;"> 
+
 
 This API is protected by copyright laws and is provided free of charge only to our players, partners and affiliates.
 
